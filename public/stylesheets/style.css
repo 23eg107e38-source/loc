@@ -1,0 +1,10 @@
+body {
+  padding: 50px;
+  font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
+  font-family: 'Courier New', cursive, monospace;
+  background-color: rgb(154, 32, 231);
+}
+
+a {
+  color: #00B7FF;
+}
